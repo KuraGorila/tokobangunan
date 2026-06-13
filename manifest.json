@@ -1,0 +1,86 @@
+{
+  "name": "Toko Bangunan - Database Management System",
+  "short_name": "Toko Bangunan",
+  "description": "Database management untuk toko bangunan dengan sync Google Sheets. Online/offline support dengan PWA technology.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "theme_color": "#1e40af",
+  "background_color": "#ffffff",
+  
+  "icons": [
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'><rect fill='%231e40af' width='192' height='192'/><text x='96' y='120' font-size='120' font-weight='bold' fill='white' text-anchor='middle'>🏗️</text></svg>",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'><rect fill='%231e40af' width='512' height='512'/><text x='256' y='340' font-size='320' font-weight='bold' fill='white' text-anchor='middle'>🏗️</text></svg>",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+
+  "screenshots": [
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 540 720'><rect fill='%23f3f4f6' width='540' height='720'/><rect fill='%231e40af' width='540' height='60'/><text x='270' y='40' font-size='24' fill='white' text-anchor='middle' font-weight='bold'>Dashboard</text></svg>",
+      "sizes": "540x720",
+      "type": "image/svg+xml",
+      "form_factor": "narrow"
+    }
+  ],
+
+  "shortcuts": [
+    {
+      "name": "Lihat Produk",
+      "short_name": "Produk",
+      "description": "Akses daftar produk",
+      "url": "/?tab=products",
+      "icons": [
+        {
+          "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 96 96'><rect fill='%233b82f6' width='96' height='96'/><text x='48' y='70' font-size='60' text-anchor='middle'>📦</text></svg>",
+          "sizes": "96x96"
+        }
+      ]
+    },
+    {
+      "name": "Lihat Penjualan",
+      "short_name": "Penjualan",
+      "description": "Akses riwayat penjualan",
+      "url": "/?tab=sales",
+      "icons": [
+        {
+          "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 96 96'><rect fill='%3310b981' width='96' height='96'/><text x='48' y='70' font-size='60' text-anchor='middle'>💰</text></svg>",
+          "sizes": "96x96"
+        }
+      ]
+    },
+    {
+      "name": "Cek Stok",
+      "short_name": "Stok",
+      "description": "Monitor status stok",
+      "url": "/?tab=stock",
+      "icons": [
+        {
+          "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 96 96'><rect fill='%23ef4444' width='96' height='96'/><text x='48' y='70' font-size='60' text-anchor='middle'>📈</text></svg>",
+          "sizes": "96x96"
+        }
+      ]
+    }
+  ],
+
+  "categories": ["business", "productivity"],
+  
+  "share_target": {
+    "action": "/share",
+    "method": "POST",
+    "enctype": "multipart/form-data",
+    "params": {
+      "title": "title",
+      "text": "text"
+    }
+  }
+}
